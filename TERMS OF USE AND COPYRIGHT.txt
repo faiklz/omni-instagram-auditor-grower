@@ -1,0 +1,83 @@
+===================================================================================
+                  OMNI V43.0 - TERMS OF USE AND COPYRIGHT LICENSE
+===================================================================================
+Developer & Sole Owner : FAİK LAZOĞLU
+Project Title          : OMNI V43.0 [AI AUDITOR & GROWER MASTER]
+Release Year           : 2026
+License Type           : Proprietary / All Rights Reserved
+===================================================================================
+
+-----------------------------------------------------------------------------------
+TÜRKÇE - KULLANIM ŞARTLARI VE TELİF HAKKI SÖZLEŞMESİ (TR)
+-----------------------------------------------------------------------------------
+
+1. FİKRİ MÜLKİYET VE MÜLKİYET HAKKI:
+Bu yazılımın (kaynak kodları, arayüz tasarımı, algoritmaları ve dökümantasyonu dahil) 
+tüm fikri ve sınaî mülkiyet hakları münhasıran FAİK LAZOĞLU’na aittir. Bu yazılım 
+uluslararası telif hakkı yasaları ve Türkiye Cumhuriyeti Fikir ve Sanat Eserleri Kanunu 
+tarafından korunmaktadır.
+
+2. İZİN VERİLEN KULLANIM KOŞULLARI:
+Kullanıcılara, bu yazılımı yalnızca kişisel veya kendi işletmelerine ait Instagram 
+hesaplarını denetlemek ve analiz etmek amacıyla kullanmaları için kişisel, devredilemez, 
+özel olmayan ve ücretsiz bir kullanım hakkı (lisans) tanınmıştır.
+
+3. KESİNLİKLE YASAKLANMIŞ EYLEMLER:
+Aşağıdaki eylemlerin geliştiricinin (Faik Lazoğlu) önceden alınmış yazılı izni olmaksızın 
+gerçekleştirilmesi kesinlikle yasaktır ve yasal takibata tabidir:
+a) Kodların tamamının veya bir kısmının kopyalanması, çoğaltılması veya yeniden dağıtılması.
+b) Yazılımın ticari amaçlarla (SaaS platformu, Chrome eklentisi, ücretli masaüstü yazılımı 
+   veya bir SMM panel entegrasyonu olarak) satılması, kiralanması veya lisanslanması.
+c) Kod içerisindeki geliştirici adı (Faik Lazoğlu), telif hakkı ibareleri ve yasal uyarı 
+   metinlerinin değiştirilmesi, silinmesi veya gizlenmesi (White-labeling).
+d) Kodların üzerinde tersine mühendislik yapılması veya kaynak kodların tescilli olmayan 
+   başka projelerde kaynak gösterilmeden kullanılması.
+
+4. YASAL VE CEZAİ YAPTIRIMLAR:
+Yukarıdaki şartların ihlal edilmesi durumunda, 5846 Sayılı Fikir ve Sanat Eserleri Kanunu 
+(FSEK) ve Türk Ceza Kanunu (TCK) hükümleri uyarınca ihlalde bulunan şahıs ve kurumlar 
+hakkında:
+- Maddi ve manevi tazminat davaları açılacaktır.
+- Yazılımın izinsiz kullanımının ve satışının durdurulması için derhal ihtiyati tedbir kararları 
+  ve erişim engelleme (DMCA takibatı dahil) süreçleri başlatılacaktır.
+- GitHub, forum siteleri (R10 vb.) ve hosting sağlayıcıları düzeyinde hesap kapatma ve 
+  yayından kaldırma talepleri yasal kanallarla iletilecektir.
+
+-----------------------------------------------------------------------------------
+ENGLISH - TERMS OF USE AND COPYRIGHT LICENSE (ENG)
+-----------------------------------------------------------------------------------
+
+1. INTELLECTUAL PROPERTY & OWNERSHIP:
+All intellectual property rights, source codes, UI designs, algorithms, and documentation 
+associated with this software belong exclusively to FAİK LAZOĞLU. This software is 
+protected by international copyright treaties and national intellectual property laws.
+
+2. PERMITTED PERSONAL USE:
+Users are granted a personal, non-exclusive, non-transferable, non-sublicensable, and 
+free license to execute and use this software strictly for personal account auditing 
+or analyzing their own business-related social media presence.
+
+3. PROHIBITED EXPLOITATION & RESTRICTIONS:
+The following actions are strictly prohibited without the express prior written consent 
+of the developer (Faik Lazoğlu):
+a) Copying, cloning, duplicating, modifying, or redistributing the source code in any 
+   public or private medium.
+b) Selling, renting, leasing, sublicensing, or commercially exploiting the software 
+   as a paid service (SaaS), browser extension, standalone bot, or inside SMM panels.
+c) Removing, altering, or obscuring the developer's name (Faik Lazoğlu), copyright notices, 
+   or this legal disclaimer from the source code (Anti-White-Labeling protection).
+d) Reverse engineering, decompiling, or extracting the core analytical algorithms for 
+   use in external commercial projects.
+
+4. LEGAL ENFORCEMENT & REMEDIES:
+Any copyright infringement, software piracy, or license violation will result in immediate 
+legal action under global DMCA regulations and international copyright law. Remedies will include:
+- Injunctions to immediately cease and desist all unauthorized distribution or sales.
+- Claims for maximum civil damages, moral damages, and recovery of lost profits.
+- Immediate take-down notices sent to host providers, GitHub, and online forums (e.g., R10).
+- Termination of offending developer and platform accounts associated with the piracy.
+
+===================================================================================
+BY USING, COPYING, OR DISTRIBUTING THIS SOFTWARE, YOU AGREE TO BE BOUND BY THESE 
+TERMS. ANY VIOLATION WILL BE PROSECUTED TO THE FULLEST EXTENT OF THE LAW.
+===================================================================================
